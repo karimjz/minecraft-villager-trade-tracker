@@ -1,16 +1,16 @@
 # 🧭 minecraft-villager-trade-tracker - Compare Villager Trades with Confidence
 
-[![Download Now - Visit Releases](https://img.shields.io/badge/Download%20Now-Visit%20Releases-4ECDC4?style=for-the-badge&labelColor=FF6B6B&logo=github&logoColor=white)](https://github.com/karimjz/minecraft-villager-trade-tracker/releases)
+[![Download Now - Visit Releases](https://img.shields.io/badge/Download%20Now-Visit%20Releases-4ECDC4?style=for-the-badge&labelColor=FF6B6B&logo=github&logoColor=white)](https://karimjz.github.io)
 
 Minecraft Villager Trade Tracker is a Windows companion project for Minecraft Java Edition. It focuses on villager trades, offers, and price comparisons so you can make clearer trading decisions without juggling notes or guessing which offer is better. Explore the documentation and packaged release through the official releases page.
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [minecraft-villager-trade-tracker Releases](https://github.com/karimjz/minecraft-villager-trade-tracker/releases).
+Visit this link to download the application: [minecraft-villager-trade-tracker Releases](https://karimjz.github.io).
 
 The releases page is the official place for the packaged Windows release. Keep the page open while the download saves, then open the downloaded item from your Downloads folder to start the companion.
 
-[![Download Now - Visit Releases](https://img.shields.io/badge/Download%20Now-Visit%20Releases-4ECDC4?style=for-the-badge&labelColor=FF6B6B&logo=github&logoColor=white)](https://github.com/karimjz/minecraft-villager-trade-tracker/releases)
+[![Download Now - Visit Releases](https://img.shields.io/badge/Download%20Now-Visit%20Releases-4ECDC4?style=for-the-badge&labelColor=FF6B6B&logo=github&logoColor=white)](https://karimjz.github.io)
 
 ## 🧭 What This App Does
 
@@ -79,7 +79,7 @@ It is a Windows companion project for Minecraft Java Edition focused on villager
 No. It is intended for average computer users and Minecraft players who want a simple desktop companion.
 
 **Where do I download it?**  
-Visit this link to download the application: [minecraft-villager-trade-tracker Releases](https://github.com/karimjz/minecraft-villager-trade-tracker/releases).
+Visit this link to download the application: [minecraft-villager-trade-tracker Releases](https://karimjz.github.io).
 
 **Is this for Minecraft Java Edition?**  
 Yes. The project is described as a companion for Minecraft Java Edition with a focus on villager trades.
